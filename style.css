@@ -1,0 +1,2647 @@
+@font-face {
+  font-family: 'Viaoda Libre';
+  src: url('Viaoda_Libre/ViaodaLibre-Regular.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+
+}
+
+:root {
+  --pink: #EAD1D0;
+  --deep: #B20909;
+  --text: #000000;
+  --BG: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Viaoda Libre', serif;
+  color: var(--text);
+  background-color: var(--BG);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 100;
+  margin: 0;
+}
+
+/* нав */
+.menu-icon,
+.close-icon {
+  display: none;
+}
+
+.header-right.mob {
+  display: none;
+}
+
+.app.mob {
+  display: none;
+}
+
+.nav {
+  background-color: var(--pink);
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5vw 7vw;
+}
+
+.logo-section a {
+  display: flex;
+  color: var(--text);
+  text-decoration: none;
+  gap: 0.5vw;
+}
+
+.logo {
+  width: 2.5vw;
+}
+
+.company-name {
+  font-size: 2vw;
+  font-weight: bold;
+  margin: 0;
+}
+
+.nav .links a {
+  margin-left: 2.5vw;
+  font-size: 1.3vw;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav .links a.active {
+  color: var(--deep);
+}
+
+.nav .links a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--deep);
+}
+
+/* Главная */
+.main {
+  background-color: var(--pink);
+  padding: 5vw 0;
+  position: relative;
+  width: 100%;
+}
+
+.hero {
+  margin-top: 1vw;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 7vw;
+}
+
+.image img {
+  position: absolute;
+  left: 3vw;
+  bottom: 0;
+  width: 55vw;
+}
+
+.text {
+  text-align: right;
+  font-weight: 100;
+}
+
+.text h1 {
+  font-size: 5vw;
+  line-height: 1.8;
+  margin-bottom: 4vw;
+}
+
+.accent {
+  color: var(--deep);
+}
+
+.btn {
+  background-color: var(--deep);
+  color: var(--BG);
+  font-size: 2.5vw;
+  padding: 0.6vw 4.5vw;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #d00f0f;
+}
+
+/* о нас */
+.about {
+  padding: 6.5vw 7vw;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9vw;
+}
+
+.about-content h2 {
+  color: var(--deep);
+  font-size: 2.5vw;
+  margin-bottom: 2vw;
+}
+
+.about-content p {
+  font-size: 1.3vw;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.about-content img {
+  width: 30vw;
+  height: auto;
+  border-radius: 2.5vw 0;
+  object-fit: cover;
+}
+
+/* почему мы */
+.why {
+  background-color: var(--pink);
+  padding: 4vw 7vw;
+  text-align: left;
+}
+
+.why-header {
+  margin-bottom: 6.5vw;
+  position: relative;
+}
+
+.why-header h2 {
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.why-header h2:first-child {
+  color: var(--deep);
+}
+
+.why-header h2:last-child {
+  position: absolute;
+  left: 4vw;
+  top: 2.5vw;
+  color: var(--text);
+}
+
+.why .icons {
+  display: flex;
+  justify-content: space-between;
+  gap: 2vw;
+}
+
+.why .icon-item {
+  display: flex;
+  flex-direction: column;
+  width: 25vw;
+}
+
+.why .icon-item img {
+  width: 3.5vw;
+  margin-bottom: 2vw;
+}
+
+.why .icon-item p {
+  font-size: 1.3vw;
+  margin-top: 0;
+}
+
+/* услуги */
+.services {
+  padding: 8vw 7vw;
+}
+
+.services-header {
+  position: relative;
+  margin-bottom: 9vw;
+}
+
+.services-header h2 {
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.services-header h2:first-child {
+  position: absolute;
+  color: var(--deep);
+  left: 42%;
+}
+
+.services-header h2:last-child {
+  position: absolute;
+  left: 47%;
+  top: 2.5vw;
+  color: var(--text);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4vw 0.5vw;
+  margin-top: 6.5vw;
+}
+
+.card {
+  display: flex;
+  gap: 1vw;
+}
+
+.card-img {
+  width: 22vw;
+  height: 16vw;
+  object-fit: cover;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.title_wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 19vw;
+}
+
+.line:nth-child(2) {
+  align-self: flex-end;
+}
+
+.card:nth-child(1) .title_wrapper .line:nth-child(2),
+.card:nth-child(3) .title_wrapper .line:nth-child(2) {
+  padding-right: 3vw;
+}
+
+.card p {
+  font-size: 1.7vw;
+  margin: 0;
+}
+
+.card a {
+  color: var(--deep);
+  text-decoration: none;
+  font-size: 1.3vw;
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.arrow {
+  width: 3.5vw;
+}
+
+/* ответы на вопросы */
+.faq {
+  position: relative;
+  padding: 8vw 7vw 0;
+}
+
+.faq-header {
+  margin-bottom: 6.5vw;
+  position: relative;
+}
+
+.faq-header h2 {
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.faq-header h2:first-child {
+  color: var(--deep);
+}
+
+.faq-header h2:last-child {
+  position: absolute;
+  left: 4.5vw;
+  top: 2.5vw;
+  color: var(--text);
+}
+
+.faq-item {
+  border-top: 0.1vw solid var(--text);
+  padding: 1.5vw 0;
+}
+
+.faq-item:last-child {
+  border-bottom: 0.1vw solid var(--text);
+}
+
+.faq-title-wrapper {
+  width: 100%;
+  font-size: 1.7vw;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+.faq-title-text {
+  flex-grow: 1;
+  margin-left: 1.5vw;
+}
+
+.faq-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plus {
+  width: 3vw;
+  transition: transform 0.3s ease;
+}
+
+.faq-content {
+  display: none;
+  margin-left: 2vw;
+  font-size: 1.3vw;
+}
+
+.faq-item.active .faq-content {
+  display: block;
+}
+
+.faq-item.active .plus {
+  transform: rotate(45deg);
+}
+
+/* форма обр связи */
+.contact {
+  padding: 8vw 7vw;
+  position: relative;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 5vw;
+}
+
+.photo {
+  width: 43vw;
+  height: 32vw;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0 2.5vw;
+  object-fit: cover;
+}
+
+.form {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.form-header {
+  position: relative;
+}
+
+.form-header h2 {
+  font-size: 2.5vw;
+  position: relative;
+  margin-bottom: 2vw;
+}
+
+.form-header h2:first-child {
+  color: var(--deep);
+}
+
+.form-header h2:last-child {
+  position: absolute;
+  left: 11vw;
+  top: 2.5vw;
+}
+
+.form input[type="text"],
+.form input[type="email"] {
+  font-family: 'Viaoda Libre';
+  padding: 1.3vw 0.3vw 0.3vw;
+  font-size: 1.7vw;
+  border: none;
+  border-bottom: 0.1vw solid var(--text);
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+.form textarea {
+  font-family: 'Viaoda Libre';
+  height: 9vw;
+  font-size: 1.3vw;
+  border: 0.1vw solid transparent;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-image: linear-gradient(var(--BG), var(--BG)),
+    linear-gradient(to bottom, #666666 60%, #000000);
+  box-shadow: none;
+  outline: none;
+  position: relative;
+  resize: vertical;
+}
+
+.form label[for="message"] {
+  color: #797979;
+  font-size: 1.7vw;
+  display: block;
+  margin: 1.3vw 0 0.3vw;
+  position: relative;
+  z-index: 2;
+  background: var(--BG);
+  padding: 0 0.2vw;
+  width: fit-content;
+}
+
+.form button {
+  width: 100%;
+  background-color: var(--deep);
+  color: var(--BG);
+  font-family: 'Viaoda Libre';
+  margin-top: 1.5vw;
+  font-size: 2vw;
+  padding: 0.1vw 7vw;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  align-self: flex-start;
+}
+
+.form button:hover {
+  background-color: #d00f0f;
+}
+
+.privacy-notice {
+  margin: 0.8vw 0;
+  font-size: 1.1vw;
+  color: #666;
+  line-height: 1.2;
+}
+
+/* страница наши услуги */
+.service-container {
+  padding: 6.5vw 7vw;
+}
+
+.service-header {
+  position: relative;
+  margin-bottom: 8vw;
+}
+
+.service-header h1 {
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.service-header h1:first-child {
+  position: absolute;
+  color: var(--deep);
+  left: 45%;
+}
+
+.service-header h1:last-child {
+  position: absolute;
+  left: 50%;
+  top: 2.5vw;
+  color: var(--text);
+}
+
+.service-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5vw;
+}
+
+.service {
+  display: flex;
+  gap: 2.5vw;
+}
+
+.service-photo {
+  width: 42vw;
+  height: 30vw;
+  object-fit: cover;
+  border-radius: 0 2.5vw;
+}
+
+.service-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-info h2 {
+  font-size: 2vw;
+  margin-bottom: 2vw;
+}
+
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3vw;
+  margin-bottom: 2vw;
+}
+
+.service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.3vw;
+}
+
+.service-item img {
+  width: 2.3vw;
+}
+
+.service-item p {
+  font-size: 1.3vw;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.service-item:not(:first-child) {
+  align-items: center;
+}
+
+.cta-row {
+  display: flex;
+  align-items: center;
+  gap: 2.5vw;
+  margin-top: auto;
+}
+
+.cta-row .btn {
+  padding: 0.6vw 2.8vw;
+  font-size: 2vw;
+  text-decoration: none;
+}
+
+.price {
+  font-size: 2.5vw;
+}
+
+.additional-services {
+  padding: 0 7vw;
+}
+
+.section-subtitle {
+  font-size: 2.5vw;
+  text-align: center;
+  color: var(--deep);
+  margin-bottom: 7vw;
+}
+
+.extras {
+  display: flex;
+  gap: 6vw;
+  justify-content: center;
+  margin-bottom: 8vw;
+  align-items: flex-end;
+}
+
+.extra {
+  border: 0.15vw solid #000000;
+  padding: 2vw;
+}
+
+.extra:nth-child(1) {
+  border-radius: 0 2.5vw;
+}
+
+.extra:nth-child(2) {
+  border-radius: 0;
+  transform: translateY(-3vw);
+}
+
+.extra:nth-child(3) {
+  border-radius: 2.5vw 0;
+}
+
+.extra p {
+  margin: 0 0 0.8vw;
+  text-align: left;
+}
+
+.extra-title {
+  margin-bottom: 0.8vw;
+  font-size: 1.7vw;
+}
+
+.extra-description {
+  font-size: 1.2vw;
+}
+
+.extra-price {
+  font-size: 1.7vw;
+  color: var(--deep);
+  text-align: right;
+}
+
+/* страница наши работы */
+.gallery-main {
+  padding: 11vw 7vw;
+}
+
+.gallery-header {
+  position: relative;
+  margin-bottom: 8vw;
+}
+
+.gallery-header h2 {
+  font-size: 2.5vw;
+  margin: 0;
+}
+
+.gallery-header h2:first-child {
+  position: absolute;
+  color: var(--deep);
+  left: 45%;
+}
+
+.gallery-header h2:last-child {
+  position: absolute;
+  left: 42vw;
+  top: 2.5vw;
+}
+
+.masonry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6vw;
+  width: 100%;
+}
+
+.gallery-item {
+  flex: 1 1 27vw;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.masonry img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.masonry img:hover {
+  transform: scale(1.05);
+}
+
+.promo-box {
+  background: var(--pink);
+  color: var(--text);
+  padding: 1.9vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 1.7vw;
+  gap: 2vw;
+
+  p {
+    margin: 0;
+  }
+}
+
+.promo-box .btn {
+  text-align: center;
+}
+
+.promo-box:last-child {
+  width: 66%;
+  font-size: 1.8vw;
+  flex-grow: 1;
+  flex-shrink: 1;
+}
+
+.masonry>.promo-box:last-child:nth-child(4n + 1),
+.masonry>.promo-box:last-child:nth-child(4n) {
+  flex-basis: 27vw;
+  font-size: 1.8vw;
+
+  .btn {
+    font-size: 2vw;
+  }
+}
+
+.image-viewer {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-viewer-img {
+  width: 95vw;
+  height: 85vh;
+  object-fit: contain;
+}
+
+.image-viewer-close {
+  position: absolute;
+  top: 1vw;
+  right: 2vw;
+  color: white;
+  font-size: 5vw;
+  cursor: pointer;
+}
+
+.image-viewer-close:hover {
+  opacity: 0.7;
+}
+
+.image-viewer-prev,
+.image-viewer-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 4vw;
+  cursor: pointer;
+  padding: 3vw;
+}
+
+.image-viewer-prev {
+  left: 2vw;
+}
+
+.image-viewer-next {
+  right: 2vw;
+}
+
+.image-viewer-prev:hover,
+.image-viewer-next:hover {
+  opacity: 0.7;
+}
+
+
+/*подвал*/
+.footer {
+  background-color: var(--pink);
+  padding: 3vw 7vw;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2vw;
+}
+
+.footer-content a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+.left h1 {
+  font-size: 2vw;
+  margin-top: 0.5vw;
+}
+
+.left p {
+  font-size: 1vw;
+  margin-top: 0;
+}
+
+.center {
+  display: flex;
+  gap: 3vw;
+  margin-top: 1vw;
+}
+
+.center a {
+  color: var(--text);
+  font-size: 1.3vw;
+  text-decoration: none;
+}
+
+.center a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--deep);
+}
+
+.right {
+  text-align: right;
+}
+
+.right p:first-child {
+  font-size: 1.3vw;
+  margin-bottom: 0;
+}
+
+.right p:last-child {
+  font-size: 1vw;
+  margin-top: 0;
+}
+
+/* форма */
+.booking-form-header.mob {
+  display: none;
+}
+
+.container-calendar {
+  background-color: var(--pink);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7vw;
+  width: 100%;
+  height: 100vh;
+  padding: 6vw;
+  flex-direction: row;
+}
+
+
+.calendar {
+  border: 0.16vw solid #000;
+  background-color: var(--pink);
+  padding: 2vw;
+  text-align: center;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.9vw;
+  padding-bottom: 1.5vw;
+}
+
+.month-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.month-btn img {
+  width: 1.5vw;
+}
+
+.day-names {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: 3vw;
+  gap: 1vw;
+}
+
+.day-names div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.6vw;
+  text-align: center;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: 3vw;
+  gap: 1.5vw;
+}
+
+.days div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6vw;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  text-align: center;
+  aspect-ratio: 1 / 1;
+}
+
+.days div:hover,
+.days .selected {
+  background-color: #FF5959;
+  color: #fff;
+}
+
+.calendar-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.8vw;
+}
+
+.date-display {
+  font-family: 'Viaoda Libre';
+  width: 19vw;
+  height: 3vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0.1vw solid #000;
+  background: none;
+  font-size: 1.7vw;
+  color: var(--deep);
+}
+
+.calendar-footer input {
+  width: 10vw;
+  height: 3vw;
+  font-family: 'Viaoda Libre';
+  font-size: 1.7vw;
+  color: var(--deep);
+  border: 0.1vw solid #000;
+  background-color: var(--pink);
+  cursor: pointer;
+  text-align: center;
+}
+
+.booking-form {
+  width: 37vw;
+  position: relative;
+}
+
+.booking-form-header h2 {
+  font-size: 2.5vw;
+  margin-bottom: 2vw;
+}
+
+.booking-form-header h2:first-child {
+  color: var(--deep);
+}
+
+.booking-form-header h2:last-child {
+  position: absolute;
+  left: 13vw;
+  top: 2.5vw;
+}
+
+.booking-form form {
+  margin-top: 3.2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vw;
+}
+
+.booking-form input,
+.booking-form select {
+  background: none;
+  border: none;
+  border-bottom: 0.05vw solid #000;
+  padding: 0.3vw 0.5vw;
+  font-size: 1.7vw;
+  font-family: 'Viaoda Libre';
+}
+
+.booking-form select {
+  cursor: pointer;
+  appearance: none;
+}
+
+.select option {
+  background: #f5e7e6;
+  color: var(--text);
+  font-family: 'Viaoda Libre';
+}
+
+.booking-form button {
+  background-color: var(--deep);
+  width: 100%;
+  color: white;
+  font-family: 'Viaoda Libre';
+  font-size: 2vw;
+  padding: 0.5vw;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.booking-form button:hover {
+  background-color: #a10808;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.policy {
+  font-size: 1.05vw;
+  margin-top: 0.5vw;
+  color: #333;
+}
+
+.exit-btn {
+  position: absolute;
+  top: 1.5vw;
+  right: 1.5vw;
+  border: none;
+  cursor: pointer;
+  background: none;
+}
+
+.exit-btn img {
+  width: 3vw;
+  transform: rotate(45deg);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  position: relative;
+  padding: 4vw;
+  background: white;
+  width: 30vw;
+  border: 0.2vw solid var(--deep);
+  text-align: center;
+}
+
+.modal-content h2 {
+  font-size: 3.8vw;
+  margin: 0;
+  color: var(--deep);
+  line-height: 0.8;
+}
+
+.modal-content p {
+  font-size: 2vw;
+  margin: 0;
+  padding-top: 2vw;
+  color: #444;
+}
+
+.modal-content .close.btn {
+  padding: 0;
+  position: absolute;
+  top: 0.3vw;
+  right: 1vw;
+  border: none;
+  background: none;
+  font-size: 4vw;
+  color: var(--deep);
+  cursor: pointer;
+}
+
+.modal-content .close.btn:hover {
+  color: #000;
+  transform: scale(1);
+}
+
+/* панель админа заявки */
+.role-section a {
+  display: flex;
+  color: var(--text);
+  align-items: center;
+  text-decoration: none;
+  gap: 0.8vw;
+}
+
+.role {
+  font-size: 1.4vw;
+  font-weight: bold;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: row;
+  gap: 1.3vw;
+}
+
+.header-right .btn.save,
+.btn.exit {
+  padding: 0.2vw 1.5vw;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3vw;
+  font-family: 'Viaoda Libre';
+}
+
+.container {
+  padding: 6.7vw 7vw;
+}
+
+.container h1 {
+  text-align: center;
+  color: var(--deep);
+  margin-bottom: 2.1vw;
+  font-size: 2.5vw;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  border: 0.05vw solid var(--text);
+  padding: 0.7vw 0.5vw;
+  font-size: 1.2vw;
+  font-weight: 100;
+  white-space: nowrap
+}
+
+td {
+  border: 0.05vw solid var(--text);
+  padding: 0.7vw 0.5vw;
+  font-size: 1vw;
+  white-space: nowrap
+}
+
+td:nth-child(7),
+th:nth-child(7) {
+  white-space: normal;
+  width: 9vw;
+}
+
+thead th {
+  background: #f1d7d7;
+  text-align: left;
+}
+
+.editable-select {
+  width: 95%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  border: none;
+  font-family: 'Viaoda Libre';
+}
+
+.editable-select.time,
+.editable-select.date {
+  font-family: 'Viaoda Libre';
+  border: none;
+  font-size: 0.9vw;
+  padding: 0.2vw 0;
+}
+
+table select {
+  font-family: 'Viaoda Libre';
+  font-size: 1vw;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+tr.changed,
+.order-item.changed {
+  background-color: #e6f2ffe8 !important;
+}
+
+.date-input,
+.time-input {
+  border: none !important;
+  outline: none;
+  font-size: 1.05em;
+  padding: 0.5em 0.7em;
+  font-family: 'Viaoda Libre';
+}
+
+/* Редактируемая ячейка */
+td[contenteditable="true"]:focus,
+p[contenteditable="true"]:focus {
+  background-color: #e6f2ffe8 !important;
+  border: 2px solid #007bff !important;
+  outline: none;
+}
+
+/* панель админа услуги */
+.services-content {
+  display: flex;
+  gap: 5vw;
+}
+
+.services-list {
+  width: 23vw;
+  background-color: var(--pink);
+  padding: 1.5vw;
+  border-radius: 0 2.5vw;
+  font-size: 1.3vw;
+}
+
+.services-list ul {
+  margin: 0;
+  padding-left: 1vw;
+}
+
+.services-list li {
+  margin-bottom: 1.5vw;
+  cursor: pointer;
+}
+
+.services-list .btn.add {
+  font-family: 'Viaoda Libre';
+  margin-left: 1vw;
+  font-size: 1.3vw;
+  padding: 0.5vw 1.7vw;
+  border: none;
+  cursor: pointer;
+}
+
+.services-form {
+  display: flex;
+  gap: 2.5vw;
+  align-items: stretch;
+  width: 100%;
+}
+
+.form-main-content {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2vw;
+}
+
+.row {
+  display: flex;
+  gap: 2vw;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-group:first-child {
+  flex: 3;
+}
+
+.form-group:last-child {
+  flex: 1;
+}
+
+.form-group.full-width {
+  flex: 1 1 100vw;
+}
+
+.services-form label {
+  font-family: 'Viaoda Libre';
+  margin-bottom: 0.5vw;
+  font-size: 1.6vw;
+}
+
+.services-form input,
+.services-form textarea {
+  font-family: 'Viaoda Libre';
+  font-size: 1.1vw;
+  background-color: #D9D9D9;
+  border: none;
+  outline: none;
+  padding: 0.5vw;
+  border: none;
+  width: 100%;
+}
+
+.services-form textarea {
+  resize: none;
+}
+
+.form-buttons {
+  padding-top: 1vw;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 2vw;
+}
+
+
+.btn.save,
+.btn.delete {
+  width: 100%;
+  font-family: 'Viaoda Libre';
+  font-size: 1.3vw;
+  padding: 0.5vw;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.delete {
+  background-color: #C7C7C7;
+  color: #000;
+  display: none;
+}
+
+.btn.delete:hover {
+  background-color: #a9a9a9;
+}
+
+.image-upload {
+  position: relative;
+  width: 24vw;
+  background-color: #fafafa;
+  border: 0.35vw dashed #b0b0b0;
+  border-radius: 2.5vw 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5vw;
+  color: #666;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+.image-upload span {
+  font-size: 8vw;
+  color: #ccc;
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.image-upload.preview span {
+  opacity: 0;
+}
+
+.image-upload:hover {
+  border-color: #777;
+  background-color: #f5f5f5;
+}
+
+.image-upload input[type="file"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.image-upload img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2.2vw 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* панель админа галерея */
+.gallery-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+  width: 100%;
+}
+
+.masonry.admin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2vw;
+  width: 55%;
+}
+
+.masonry.admin .gallery-item {
+  flex: 1 1 14vw;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.promo-box.admin {
+  background: var(--pink);
+  color: var(--text);
+  padding: 0.7vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 1vw;
+
+  .btn {
+    font-size: 1.2vw;
+    text-align: center;
+    padding: 0.5vw;
+  }
+}
+
+.promo-box.admin:last-child {
+  width: 30%;
+  font-size: 1vw;
+  flex-grow: 1;
+  flex-basis: 30vw;
+  flex-shrink: 1;
+
+  p {
+    font-size: 1.2vw;
+  }
+}
+
+.promo-box.admin:last-child {
+    font-size: 1vw;
+    flex-grow: 1;
+    flex-basis: 30vw;
+    flex-shrink: 1;
+}
+
+.masonry.admin>.promo-box.admin:last-child:nth-child(4n + 1),
+.masonry.admin>.promo-box.admin:last-child:nth-child(4n) {
+  flex-basis: 14vw;
+
+  p {
+    font-size: 1vw;
+  }
+
+  .btn {
+    font-size: 1.2vw;
+  }
+}
+
+
+.galleryForm {
+  flex: 0 1 38%;
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+}
+
+.image-upload.gallery {
+  position: relative;
+  width: 100%;
+  height: 26vw;
+  border-radius: 0;
+  background: #f8f8f8;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-upload.gallery input[type="file"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.image-upload.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover {
+  -webkit-text-fill-color: inherit;
+  box-shadow: 0 0 0 1000px transparent inset;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+
+/* панель админа вход */
+.page {
+  height: 100vh;
+  background: linear-gradient(to bottom, #ffffff, #f3c1c1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  background: var(--BG);
+  width: 32vw;
+  padding: 3.4vw;
+  text-align: center;
+  gap: 1vw;
+}
+
+.formgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1vw;
+}
+
+.form-box h2 {
+  font-size: 1.9vw;
+  text-decoration: var(--deep) underline;
+}
+
+.form-box input {
+  box-sizing: border-box;
+  width: 100%;
+  border: none;
+  border-bottom: 0.15vw solid #000;
+  padding: 0.4vw 1vw;
+  font-size: 1.3vw;
+  outline: none;
+  font-family: 'Viaoda Libre';
+}
+
+.form-box button {
+  width: 100%;
+  border: none;
+  padding: 0.4vw;
+  font-size: 1.7vw;
+  font-family: 'Viaoda Libre';
+  margin-top: 1vw;
+}
+
+.error-text {
+  padding-top: 0.5vw;
+  color: var(--deep);
+  font-size: 1vw
+}
+
+/* АДАПТИВ */
+@media (max-width:768px) {
+  .nav .content {
+    padding: 7vw 3.5vw 1vw;
+  }
+
+  .menu-icon,
+  .close-icon {
+    display: inline-block;
+    width: 10vw;
+    z-index: 101;
+  }
+
+  .logo-section a {
+    display: flex;
+    align-items: center;
+  }
+
+  .logo {
+    width: 8vw;
+  }
+
+  .company-name {
+    font-size: 4vw;
+  }
+
+  .links {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    right: 0;
+    top: 0;
+    background-color: var(--BG);
+    height: 100vh;
+    width: 45vw;
+    padding: 6vw 4.7vw;
+    z-index: 100;
+    gap: 6vw;
+    transition: transform .2s ease-in-out;
+    transform: translateX(100%)
+  }
+
+  .links.active {
+    transform: translateX(0)
+  }
+
+  .links a {
+    font-size: 4.7vw;
+  }
+
+  .links img {
+    align-self: flex-end;
+    width: 10vw;
+    cursor: pointer;
+    z-index: 102;
+  }
+
+  .menu-icon.active {
+    opacity: 0;
+  }
+
+  .menu-icon {
+    opacity: 1;
+    transition: opacity .2s ease-in-out;
+  }
+
+  .close-icon {
+    transform: rotate(45deg);
+  }
+
+  .main {
+    padding: 5vw 0;
+  }
+
+  .hero {
+    margin: 0;
+    padding: 2vw 3.5vw;
+  }
+
+  .image img {
+    position: absolute;
+    left: -5vw;
+    bottom: 0;
+    width: 50vw;
+  }
+
+  .text {
+    text-align: right;
+    font-weight: 100;
+  }
+
+  .text h1 {
+    font-size: 7vw;
+    line-height: 1.7;
+    margin-bottom: 4vw;
+  }
+
+  .accent {
+    color: var(--deep);
+  }
+
+  .btn {
+    font-size: 4.2vw;
+    padding: 2vw 5vw;
+  }
+
+  .about {
+    padding: 11vw 3.5vw;
+  }
+
+  .about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 7vw;
+  }
+
+  .about-content h2 {
+    font-size: 5.7vw;
+    margin-bottom: 5vw;
+  }
+
+  .about-content p {
+    font-size: 4vw;
+  }
+
+  .about-content img {
+    width: 100%;
+    border-radius: 2.5vw 0;
+  }
+
+
+  .why {
+    padding: 5vw 3.5vw;
+  }
+
+  .why-header {
+    margin-bottom: 10vw;
+    position: relative;
+  }
+
+  .why-header h2 {
+    font-size: 5.7vw;
+  }
+
+  .why-header h2:last-child {
+    left: 12vw;
+    top: 6vw;
+  }
+
+  .why .icons {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5vw;
+  }
+
+  .why .icon-item {
+    width: 94vw;
+  }
+
+  .why .icon-item img {
+    width: 7vw;
+    margin-bottom: 1.5vw;
+  }
+
+  .why .icon-item p {
+    font-size: 4.7vw;
+    margin: 0;
+  }
+
+  .services {
+    padding: 11vw 3.5vw 0;
+  }
+
+  .services-header {
+    margin-bottom: 15vw;
+  }
+
+  .services-header h2 {
+    font-size: 5.7vw;
+  }
+
+  .services-header h2:first-child {
+    left: 0;
+  }
+
+  .services-header h2:last-child {
+    left: 12vw;
+    top: 6vw;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+  }
+
+  .card {
+    gap: 3vw;
+  }
+
+  .card-img {
+    width: 45vw;
+    height: 35vw;
+  }
+
+  .title_wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 45vw;
+  }
+
+  .line:nth-child(2) {
+    align-self: flex-end;
+  }
+
+  .card:nth-child(1) .title_wrapper .line:nth-child(2),
+  .card:nth-child(3) .title_wrapper .line:nth-child(2) {
+    padding-right: 3vw;
+  }
+
+  .card:nth-child(2) .title_wrapper .line:nth-child(2),
+  .card:nth-child(4) .title_wrapper .line:nth-child(2) {
+    padding-right: 3vw;
+  }
+
+  .card p {
+    font-size: 4.5vw;
+    margin: 0;
+  }
+
+  .card a {
+    color: var(--deep);
+    text-decoration: none;
+    font-size: 3.8vw;
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+  }
+
+  .arrow {
+    width: 11vw;
+  }
+
+  .faq {
+    padding: 11vw 3.5vw 0;
+  }
+
+  .faq-header {
+    margin-bottom: 9vw;
+  }
+
+  .faq-header h2 {
+    font-size: 5.7vw;
+  }
+
+  .faq-header h2:last-child {
+    left: 12vw;
+    top: 6vw;
+  }
+
+  .faq-item {
+    border-top: 0.4vw solid var(--text);
+    padding: 2.3vw 0;
+  }
+
+  .faq-item:last-child {
+    border-bottom: 0.4vw solid var(--text);
+  }
+
+  .faq-title-wrapper {
+    width: 100%;
+    font-size: 4.2vw;
+  }
+
+  .faq-title-text {
+    flex-grow: 1;
+    margin-left: 1.1vw;
+  }
+
+  .plus {
+    width: 8vw;
+  }
+
+  .faq-content {
+    margin: 0;
+    padding-left: 3vw;
+    font-size: 3.8vw;
+  }
+
+  .faq-content ul {
+    padding-left: 6vw;
+  }
+
+  .contact {
+    padding: 11vw 3.5vw;
+  }
+
+  .contact-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .photo {
+    display: none;
+  }
+
+  .form-header {
+    position: relative;
+  }
+
+  .form-header h2 {
+    font-size: 5.7vw;
+    position: relative;
+    margin-bottom: 8vw;
+  }
+
+  .form-header h2:last-child {
+    left: 20vw;
+    top: 6vw;
+  }
+
+  .form input[type="text"],
+  .form input[type="email"] {
+    padding: 1.8vw 1vw;
+    font-size: 4.2vw;
+    border-bottom: 0.4vw solid var(--text);
+  }
+
+  .form textarea {
+    height: 32vw;
+    font-size: 4.2vw;
+    border: 0.4vw solid transparent;
+  }
+
+  .form label[for="message"] {
+    font-size: 4.2vw;
+    margin: 0;
+    padding: 1.8vw 1vw;
+  }
+
+  .form button {
+    width: 100%;
+    margin-top: 4.7vw;
+    font-size: 4.7vw;
+    padding: 2vw;
+  }
+
+  .privacy-notice {
+    margin: 1.6vw 0;
+    font-size: 3.5vw;
+  }
+
+  .footer {
+    padding: 4.2vw 3.5vw;
+  }
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    gap: 0;
+  }
+
+  .left {
+    width: auto;
+  }
+
+  .left h1 {
+    font-size: 5.7vw;
+    margin-top: 0;
+  }
+
+  .left p {
+    font-size: 3.5vw;
+  }
+
+  .center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 7vw;
+    margin-top: 8vw;
+  }
+
+  .center a {
+    font-size: 4.7vw;
+  }
+
+  .right {
+    position: absolute;
+    text-align: right;
+    top: 0vw;
+    right: 3.5vw
+  }
+
+  .right p:first-child {
+    margin-top: 1.8vw;
+    font-size: 3.8vw;
+  }
+
+  .right p:last-child {
+    font-size: 3.7vw;
+    margin-top: 0.4vw;
+  }
+
+  .service-container {
+    padding: 10vw 3.5vw;
+  }
+
+  .service-header {
+    margin-bottom: 18vw;
+  }
+
+  .service-header h1 {
+    font-size: 5.7vw;
+  }
+
+  .service-header h1:first-child {
+    left: 35%;
+  }
+
+  .service-header h1:last-child {
+    left: 45%;
+    top: 6vw;
+  }
+
+  .service-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8vw;
+    padding-bottom: 8vw;
+  }
+
+  .service {
+    flex-direction: column;
+    gap: 3vw;
+  }
+
+  .service-photo {
+    width: 100%;
+    border-radius: 0 2.5vw;
+    height: auto;
+  }
+
+  .service-info {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-info h2 {
+    font-size: 5vw;
+    margin-bottom: 3vw;
+  }
+
+  .service-list {
+    gap: 3vw;
+    margin-bottom: 3vw;
+  }
+
+  .service-item {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3vw;
+  }
+
+  .service-item img {
+    width: 8vw;
+  }
+
+  .service-item p {
+    font-size: 3.5vw;
+    line-height: 1.4;
+  }
+
+  .cta-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3.5vw;
+    margin-top: 2vw;
+  }
+
+  .cta-row .btn {
+    flex: 1 1 auto;
+    padding: 2vw;
+    font-size: 3.8vw;
+    text-align: center;
+  }
+
+  .price {
+    font-size: 4.7vw;
+    white-space: nowrap;
+  }
+
+  .additional-services {
+    padding: 0 3.5vw;
+  }
+
+  .section-subtitle {
+    font-size: 5.7vw;
+    margin-bottom: 5vw;
+  }
+
+  .extras {
+    display: flex;
+    flex-direction: column;
+    gap: 6vw;
+    justify-content: center;
+    margin-bottom: 16vw;
+    align-items: center;
+  }
+
+  .extra {
+    width: 100%;
+    border: 0.4vw solid #000000;
+    padding: 4vw;
+  }
+
+  .extra:nth-child(2) {
+    border-radius: 0;
+    transform: translateY(0);
+  }
+
+  .extra-title {
+    padding-bottom: 3.5vw;
+    font-size: 4.7vw;
+  }
+
+  .extra-description {
+    font-size: 3.8vw;
+  }
+
+  .extra-price {
+    font-size: 4.7vw;
+  }
+
+
+  .gallery-main {
+    padding: 10vw 3.5vw;
+  }
+
+  .gallery-header {
+    position: relative;
+    margin-bottom: 18vw;
+  }
+
+  .gallery-header h2 {
+    font-size: 5.7vw;
+    margin: 0;
+  }
+
+  .gallery-header h2:first-child {
+    left: 35%;
+  }
+
+  .gallery-header h2:last-child {
+    left: 45%;
+    top: 6vw;
+  }
+
+  .masonry {
+    gap: 4vw;
+  }
+
+  .gallery-item {
+    flex: 1 1 43vw;
+  }
+
+  .promo-box .btn {
+    font-size: 3.5vw;
+    padding: 2vw;
+  }
+
+  .promo-box:last-child {
+    width: 43vw;
+    font-size: 3vw;
+    padding: 2vw;
+    gap: 3vw;
+  }
+
+  .masonry>.promo-box:last-child:nth-child(4n + 1),
+  .masonry>.promo-box:last-child:nth-child(4n) {
+    flex-basis: 43vw;
+    font-size: 3vw;
+
+    .btn {
+      font-size: 3.5vw;
+      padding: 2vw;
+    }
+  }
+
+  .image-viewer-img {
+    width: 80vw;
+    height: 80vh;
+  }
+
+  .image-viewer-close {
+    top: 2vw;
+    right: 4vw;
+    font-size: 12vw;
+  }
+
+  .image-viewer-prev,
+  .image-viewer-next {
+    padding: 0;
+    font-size: 10vw;
+  }
+
+  /*форма*/
+  .booking-form-header.mob {
+    display: inline;
+  }
+
+  .booking-form-header {
+    display: none;
+  }
+
+  .booking-form-header.mob h2 {
+    font-size: 5.7vw;
+    right: 15%;
+    position: relative;
+    margin-bottom: 8vw;
+  }
+
+  .booking-form-header.mob h2:last-child {
+    position: absolute;
+    left: 53vw;
+    top: 26vw;
+  }
+
+  .container-calendar {
+    flex-direction: column;
+    align-items: center;
+    padding: 20vw 3.5vw;
+    height: auto;
+    gap: 4vw;
+  }
+
+  .calendar {
+    width: 100%;
+    padding: 4vw;
+  }
+
+  .calendar-header {
+    font-size: 5vw;
+    padding-bottom: 5vw;
+  }
+
+  .month-btn img {
+    width: 4vw;
+  }
+
+  .day-names {
+    gap: 3vw;
+    margin-bottom: 4vw;
+  }
+
+  .day-names div {
+    font-size: 5vw;
+  }
+
+  .days {
+    gap: 5vw;
+  }
+
+  .days div {
+    font-size: 5vw;
+  }
+
+  .calendar-footer {
+    padding-top: 5vw
+  }
+
+  .date-display {
+    width: 59vw;
+    height: 8vw;
+    font-size: 3.8vw;
+    padding: 1vw 0;
+  }
+
+  .calendar-footer input {
+    width: 20vw;
+    height: 8vw;
+    font-size: 3.8vw;
+  }
+
+  .booking-form {
+    width: 100%;
+  }
+
+  .booking-form form {
+    gap: 3vw;
+  }
+
+  .booking-form input,
+  .booking-form select {
+    font-size: 4.2vw;
+    padding: 1.3vw 1vw;
+  }
+
+  .booking-form button {
+    width: 100%;
+    font-size: 4.7vw;
+    padding: 2vw 0;
+  }
+
+  .policy {
+    font-size: 3.5vw;
+  }
+
+  .exit-btn {
+    position: absolute;
+    top: 1.5vw;
+    right: 1.5vw;
+    border: none;
+    cursor: pointer;
+    background: none;
+  }
+
+  .exit-btn img {
+    width: 10vw;
+    transform: rotate(45deg);
+  }
+
+  /* АДАПТИВ панели админа*/
+  .form-box {
+    width: 94vw;
+    padding: 6vw;
+    gap: 3vw;
+  }
+
+  .form-box h2 {
+    font-size: 5.7vw;
+  }
+
+  .form-box input {
+    border-bottom: 0.4vw solid #000;
+    padding: 0.5vw 1vw;
+    font-size: 4.7vw;
+  }
+
+  .form-box button {
+    padding: 2vw;
+    font-size: 4.7vw;
+    margin-top: 2vw;
+  }
+
+  .link-text {
+    font-size: 3.8vw;
+  }
+
+  .nav .links a {
+    margin-left: 0;
+    font-size: 4.7vw;
+
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .header-right.mob {
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+  }
+
+  .role {
+    font-size: 3.8vw;
+  }
+
+  .header-right .btn.save,
+  .btn.exit {
+    padding: 2vw;
+    font-size: 4.2vw;
+  }
+
+  .container {
+    padding: 10vw 3.5vw;
+  }
+
+  .container h1 {
+    margin-bottom: 6vw;
+    font-size: 5.7vw;
+  }
+
+  .app.mob {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vw;
+
+  }
+
+  .table {
+    display: none;
+  }
+
+  .order-title-wrapper {
+    display: flex;
+    align-items: center;
+    padding: 1vw;
+    border-bottom: 0.4vw solid var(--text);
+
+    h2 {
+      font-size: 4vw;
+    }
+  }
+
+  .order-title-text {
+    display: flex;
+    width: 100%;
+  }
+
+  .order-number {
+    width: 32%;
+    font-size: 4.2vw;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .order-name {
+    font-size: 3.8vw;
+    font-weight: 600;
+    padding-left: 1vw;
+  }
+
+  .order-toggle {
+    background: none;
+    border: none;
+  }
+
+  .order-toggle img {
+    width: 5vw;
+    height: 5vw;
+  }
+
+  .order-content {
+    display: none;
+    padding: 1vw;
+  }
+
+  .order-item.active .order-content {
+    display: block;
+  }
+
+  .order-item.active .order-toggle img {
+    transform: rotate(45deg);
+  }
+
+  .order-row {
+    display: flex;
+    align-items: flex-start;
+    padding: 2vw 0;
+    border-bottom: 0.3vw solid #e0e0e0;
+    font-size: 3.8vw;
+  }
+
+  .order-row p:first-child {
+    width: 30%;
+    color: #8c8c8c;
+    margin: 0;
+  }
+
+  .order-row p:last-child {
+    color: #000;
+    margin: 0;
+  }
+
+  .order-row select {
+    font-size: 3.8vw;
+    padding: 0;
+    font-family: 'Viaoda Libre';
+    border: none;
+    background: #fff;
+    height: auto;
+    white-space: normal !important;
+    word-wrap: break-word !important;
+  }
+
+  .editable-select {
+    width: 72%;
+    font-size: 3.8vw;
+    padding: 0;
+    font-family: 'Viaoda Libre';
+  }
+
+
+  .services-content {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 6vw;
+  }
+
+  .services-list {
+    padding: 5vw;
+    width: 100%;
+    font-size: 4.2vw;
+  }
+
+  .services-list ul {
+    margin: 0 0 3vw 0;
+    padding-left: 5vw;
+  }
+
+  .services-list .btn.add {
+    margin-left: 5vw;
+    font-size: 4.2vw;
+    padding: 1vw 8vw;
+  }
+
+  .services-form-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 4vw;
+    flex: 2 1;
+  }
+
+  .services-form {
+    display: flex;
+    width: 100%;
+    flex: 1;
+    gap: 4vw;
+    flex-direction: column-reverse;
+  }
+
+  .form-main-content {
+    gap: 4vw;
+  }
+
+  .row {
+    gap: 5vw;
+  }
+
+  .form-group:first-child {
+    flex: 4;
+  }
+
+  .form-group:last-child {
+    flex: 1;
+  }
+
+  .services-form label {
+    margin-bottom: 1vw;
+    font-size: 4.2vw;
+  }
+
+  .services-form input,
+  .services-form textarea {
+    font-size: 4.2vw;
+    white-space: normal;
+    padding: 1.2vw;
+  }
+
+  .services-form textarea {
+    resize: none;
+  }
+
+  .form-buttons {
+
+    gap: 5vw;
+  }
+
+  .btn.save {
+    font-size: 4.2vw;
+    padding: 1.2vw;
+  }
+
+  .btn.delete {
+    font-size: 4.2vw;
+    padding: 1.2vw;
+  }
+
+  .image-upload {
+    width: 100%;
+    height: 60vw;
+    font-size: 15vw;
+    z-index: 1;
+  }
+
+  .gallery-wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 5vw;
+  }
+
+  .galleryForm {
+    width: 100%;
+  }
+
+  .image-upload.gallery {
+    height: 60vw;
+  }
+
+  .masonry.admin {
+    gap: 4vw;
+    width: 100%;
+  }
+
+  .masonry.admin .gallery-item.admin {
+    flex: 1 1 43vw;
+  }
+
+  .promo-box.admin .btn {
+    font-size: 3.5vw;
+    padding: 2vw;
+  }
+
+  .promo-box.admin:last-child {
+    width: 43vw;
+    padding: 2vw;
+        flex-basis: 43vw;
+    gap: 3vw;
+        p{
+      font-size: 3vw;
+    }
+  }
+
+  .masonry.admin>.promo-box.admin:last-child:nth-child(4n + 1),
+  .masonry.admin>.promo-box.admin:last-child:nth-child(4n) {
+    flex-basis: 43vw;
+    font-size: 3vw;
+    p{
+      font-size: 3vw;
+    }
+    .btn {
+      font-size: 3.5vw;
+      padding: 2vw;
+    }
+  }
+
+}
